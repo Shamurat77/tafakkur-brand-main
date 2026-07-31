@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="USTOZ RASMI">
+<rect width="600" height="800" fill="#0A1B3D"/>
+<rect x="10" y="10" width="580" height="780" fill="none" stroke="#C9A227" stroke-opacity="0.35" stroke-width="4" rx="24"/>
+<g transform="translate(300.0,352.0) scale(3.4)" fill="none" stroke="#C9A227" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-28" r="26"/><path d="M-46 52c0-26 21-46 46-46s46 20 46 46"/></g>
+<text x="300.0" y="672.0" fill="#C9A227" font-family="Inter, Helvetica, Arial, sans-serif" font-size="36" letter-spacing="3" text-anchor="middle">USTOZ RASMI</text>
+</svg>

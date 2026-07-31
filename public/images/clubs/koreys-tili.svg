@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="FOTO TEZ ORADA">
+<rect width="600" height="750" fill="#0A1B3D"/>
+<rect x="10" y="10" width="580" height="730" fill="none" stroke="#C9A227" stroke-opacity="0.35" stroke-width="4" rx="24"/>
+<g transform="translate(300.0,330.0) scale(3.2)" fill="none" stroke="#C9A227" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-46" y="-26" width="92" height="66" rx="10"/><circle cx="0" cy="7" r="22"/><path d="M-18 -26l10 -14h16l10 14"/></g>
+<text x="300.0" y="630.0" fill="#C9A227" font-family="Inter, Helvetica, Arial, sans-serif" font-size="36" letter-spacing="3" text-anchor="middle">FOTO TEZ ORADA</text>
+</svg>
